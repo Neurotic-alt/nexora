@@ -53,10 +53,10 @@ This repository serves as the project's documentation and showcase.
 
 ### Dashboard — Dark Mode
 
-<img width="1366" height="650" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/f1d4b5e4-841d-41a3-bbbe-e64854def7d2" />
-<img width="1366" height="649" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/7142dad3-99d3-423a-97af-4a873aa43170" />
-<img width="1366" height="652" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/eb322e64-0054-4fe7-a0e3-5d74b303ae00" />
-<img width="1366" height="652" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/6011b178-5511-415e-b839-aff30d689bc7" />
+<img width="1774" height="887" alt="Nexora dashboard with zero workflows" src="https://github.com/user-attachments/assets/8c9cfbf6-cc68-4be9-9536-b34eb563e30f" />
+<img width="1819" height="865" alt="Dark workflow map editor with anonymized profile" src="https://github.com/user-attachments/assets/c528f807-675d-45f4-ae6f-4834db271c14" />
+<img width="1816" height="866" alt="Dark dashboard with zero workflows" src="https://github.com/user-attachments/assets/5bae40e9-1367-4c7a-aee5-cca6abe05ffc" />
+<img width="1818" height="865" alt="Light cream dashboard with one workflow-1" src="https://github.com/user-attachments/assets/4815c0f3-48f9-4ac5-b3f7-27b86682411a" />
 
 
 
