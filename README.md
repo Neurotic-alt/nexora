@@ -49,3 +49,14 @@ Nexora transforms everyday tasks and ideas into structured, executable workflows
 Functional MVP under active development.
 
 This repository serves as the project's documentation and showcase.
+## Screenshots
+
+### Dashboard — Dark Mode
+
+<img width="1366" height="650" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/f1d4b5e4-841d-41a3-bbbe-e64854def7d2" />
+<img width="1366" height="649" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/7142dad3-99d3-423a-97af-4a873aa43170" />
+<img width="1366" height="652" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/eb322e64-0054-4fe7-a0e3-5d74b303ae00" />
+<img width="1366" height="652" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/6011b178-5511-415e-b839-aff30d689bc7" />
+
+
+
